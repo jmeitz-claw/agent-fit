@@ -1,0 +1,10 @@
+{
+  "schema": "agentfit.registry/v1",
+  "note": "Example defaults, verify with your provider.",
+  "models": [
+    {"id": "local-8k", "locality": "local", "context_window": 8192, "max_output_tokens": 2048, "tool_calling": true, "json_output": true, "vision": false, "streaming": true, "rpm": 600, "cost_in_per_mtok": 0, "cost_out_per_mtok": 0},
+    {"id": "local-32k", "locality": "local", "context_window": 32768, "max_output_tokens": 4096, "tool_calling": true, "json_output": true, "vision": false, "streaming": true, "rpm": 600, "cost_in_per_mtok": 0, "cost_out_per_mtok": 0},
+    {"id": "cloud-small", "locality": "remote", "context_window": 16384, "max_output_tokens": 4096, "tool_calling": true, "json_output": true, "vision": false, "streaming": true, "rpm": 60, "tpm": 100000, "cost_in_per_mtok": 0.5, "cost_out_per_mtok": 1.5, "declined_policy_categories": ["weapons"]},
+    {"id": "cloud-vision", "locality": "remote", "context_window": 128000, "max_output_tokens": 8192, "tool_calling": true, "json_output": true, "vision": true, "streaming": true, "rpm": 60, "cost_in_per_mtok": 3.0, "cost_out_per_mtok": 12.0, "declined_policy_categories": ["weapons"]}
+  ]
+}

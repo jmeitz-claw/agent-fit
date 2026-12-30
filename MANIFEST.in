@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+graft tests
+graft agentfit_lite/examples
+global-exclude __pycache__

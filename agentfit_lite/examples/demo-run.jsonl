@@ -1,0 +1,4 @@
+{"step": "collect", "model": "cloud-small", "status": 429, "error": {"type": "rate_limit_error", "message": "Too many requests"}, "latency_ms": 800}
+{"step": "summarize", "model": "local-8k", "latency_ms": 2100, "choices": [{"message": {"content": "{\"notes\": [\"fixed scheduler\"}"}, "finish_reason": "stop"}], "response_format": "json"}
+{"step": "screenshot-review", "model": "cloud-small", "task_note": "describe UI layout", "choices": [{"message": {"refusal": "I cannot assist with that."}, "finish_reason": "stop"}]}
+{"step": "collect", "model": "cloud-small", "latency_ms": 900, "choices": [{"message": {"tool_calls": [{"function": {"name": "repo_read", "arguments": "{\"path\": "}}]}, "finish_reason": "tool_calls"}]}

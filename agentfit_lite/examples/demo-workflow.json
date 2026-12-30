@@ -1,0 +1,16 @@
+{
+  "name": "release-notes-pipeline",
+  "rate_groups": {"shared-cloud-key": {"rpm": 60}},
+  "steps": [
+    {"id": "collect", "model": "cloud-small", "requires": ["tool_calling"], "estimated_input_tokens": 3000, "estimated_output_tokens": 20000,
+     "tools": ["repo_read"], "permissions": ["repo_read"], "projected_rpm": 40, "rate_group": "shared-cloud-key"},
+    {"id": "screenshot-review", "model": "cloud-small", "requires": ["vision"], "estimated_input_tokens": 2500, "estimated_output_tokens": 1500,
+     "projected_rpm": 30, "rate_group": "shared-cloud-key", "task_is_benign": true},
+    {"id": "summarize", "model": "local-8k", "requires": ["json_output"], "sample_file": "sample_changelog.txt", "estimated_output_tokens": 1200,
+     "output_format": "json", "tools": ["write_file", "shell"], "permissions": ["write_file"]}
+  ],
+  "edges": [
+    {"from": "collect", "to": "screenshot-review"},
+    {"from": "collect", "to": "summarize", "tokens": 20000}
+  ]
+}
