@@ -3,7 +3,7 @@ requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "agent-fit"
+name = "agent-fit-cli"
 version = "0.1.4"
 description = "Free local-first pre-run capability, context, permission and rate-limit checks for multi-model agent workflows (AgentFit Lite)."
 readme = "README.md"
@@ -26,6 +26,7 @@ agentfit = "agentfit_lite.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/jmeitz-claw/agent-fit"
+PyPI = "https://pypi.org/project/agent-fit-cli/"
 
 [tool.setuptools.packages.find]
 where = ["."]

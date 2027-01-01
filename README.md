@@ -1,5 +1,7 @@
 # AgentFit Lite
 
+[![PyPI](https://img.shields.io/pypi/v/agent-fit-cli.svg)](https://pypi.org/project/agent-fit-cli/)
+
 Catch multi-agent, multi-model mismatches before the run: a step that needs vision on a model without it, input near or over the context window, a handoff that is too big for the next model, missing tool permissions, and projected or shared rate limits.
 
 Free and MIT licensed. Runs locally on Python 3.9+ with no required dependencies (PyYAML is optional; JSON always works).
@@ -7,8 +9,10 @@ Free and MIT licensed. Runs locally on Python 3.9+ with no required dependencies
 ## Install
 
 ```bash
-pip install agent-fit
+pip install agent-fit-cli
 ```
+
+Available on [PyPI as agent-fit-cli](https://pypi.org/project/agent-fit-cli/).
 
 Alternatively, install the wheel from the [GitHub release](https://github.com/jmeitz-claw/agent-fit/releases/tag/v0.1.4):
 

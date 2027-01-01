@@ -3,7 +3,7 @@
 Requires Python 3.9+. No required dependencies (PyYAML optional).
 
 ```bash
-pip install https://github.com/jmeitz-claw/agent-fit/releases/download/v0.1.4/agent_fit-0.1.4-py3-none-any.whl
+pip install agent-fit-cli
 agentfit --version
 ```
 
@@ -31,4 +31,10 @@ From a checkout of this repository:
 ```bash
 agentfit check agentfit_lite/examples/demo-workflow.json -r agentfit_lite/examples/demo-registry.json
 agentfit observe agentfit_lite/examples/demo-run.jsonl
+```
+
+The wheel from the [GitHub release](https://github.com/jmeitz-claw/agent-fit/releases/tag/v0.1.4) is still available as an alternative:
+
+```bash
+pip install https://github.com/jmeitz-claw/agent-fit/releases/download/v0.1.4/agent_fit-0.1.4-py3-none-any.whl
 ```
