@@ -69,3 +69,7 @@ Reads TraceReplay cassettes, LoopLedger ledgers, or OpenAI/Anthropic-style JSONL
 ## Starter registry
 
 With no `-r`, AgentFit uses a bundled starter registry of real model families. Each value records its official provider docs URL and retrieval date; values that could not be sourced are left blank (unknown).
+
+## Upgrade
+
+Get the paid edition, **AgentFit Pro**, on [Gumroad](https://meitzcraft7.gumroad.com/l/zerhid).
